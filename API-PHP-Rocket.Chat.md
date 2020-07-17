@@ -1,0 +1,2 @@
+Il existe une API PHP Rocket qui a été forkée un certain nombre de fois, à voir ce qu'on utilise, sachant que toute la partie "Écrire des messages" ne nous intéresse pas.
+https://github.com/Fab1en/rocket-chat-rest-client/network
