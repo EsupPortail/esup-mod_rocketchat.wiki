@@ -44,8 +44,12 @@ user_deleted : vérifier si le compte est dans rocket chat si oui le desactive
   * role_assigned, role_capabilities_updated, role_unassigned (ou prise en charge via cron task) 
 ### évênement à vérifier
 * group_deleted, group_member_added, group_member_removed, grouping_deleted -> à vérifier
-  * pas d'influence sur les inscriptions au cours, rien de spécial de déclenché => à implémenter 
-* cohort_deleteted, cohort_member_added, cohort_member_removed -> à vérifier 
+  * pas d'influence sur les inscriptions au cours, rien de spécial de déclenché
+  * c'est en fait la restriction (avaibility) qui contrôle l'accès à un module
+  * :warning: à voir suite analyse du fonctionnement de la restriction
+* cohort_deleteted, cohort_member_added, cohort_member_removed -> à vérifier
+  * pas de restriction repérée
+  * :warning: à voir suite analyse fonctionnement de la restriction 
 
 ## Restriction d'accès au module
 :warning: TODO , voir comment bien le prendre en compte pour les inscriptions/desinscriptions aux rooms rocketchat
