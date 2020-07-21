@@ -21,15 +21,31 @@
 #### Inscriptions désinscriptions des utilisateurs
 * notion de rôle rocketchat en fonction du rôle moodle sur le module
 
-## Evênement moodle
+##Prise en charge de la restrictions d'accès module / avaibility et achèvement
+il faut prendre en charge accès restreint au module
+* l'inscriptions au cours
+* les critères de restriction
+* les critères d'achèvement d'activités
+### fonctionnement inscription au cours, groupes, cohortes
+* évènements user_enrolment_created|updated|deleted
+* 
+
+## Evênement moodle/observers
 Fichiers db/events.php et observer.php
 user_deleted : vérifier si le compte est dans rocket chat si oui le desactive 
 * course_deleted
 * module_deleted 
 * module_updated 
 * group_member_added|removed
-* user_enrolment_created|updated
+* user_enrolment_created|updated|deleted
+* user_deleted
 * :warning: TODO chercher s'il n'y pas d'autres evt
+* pour la prise en charge des roles côté RC 
+  * role_assigned, role_capabilities_updated, role_unassigned (ou prise en charge via cron task) 
+### évênement à vérifier
+* group_deleted, group_member_added, group_member_removed, grouping_deleted -> à vérifier
+  * pas d'influence sur les inscriptions au cours, rien de spécial de déclenché => à implémenter 
+* cohort_deleteted, cohort_member_added, cohort_member_removed -> à vérifier 
 
 ## Restriction d'accès au module
 :warning: TODO , voir comment bien le prendre en compte pour les inscriptions/desinscriptions aux rooms rocketchat
@@ -40,7 +56,13 @@ fichier settings.php
 * setting de choix du displayname rocketchat avec formattage possible à partir des variables de la table user
 * préfixe du nom du canal créé
 
-## Administration du moodle
+## Administration de l'instance d'un module rocketchat
 * ouvrir dans une nouvelle fenêtre / onglet / iframe  -> fonctionnalité par défaut des plugins de type moodle
 
+## Backup restore
+* A faire absoluement
 
+## Evênement moodle à créer
+* certians evt à surcharger éventuellemet
+* peut être d'autres à créer
+//TODO
