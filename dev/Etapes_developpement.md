@@ -8,9 +8,9 @@
 * communication entre moodle et rocketchat
 * utilisation d'un framework? spore?'
 ### processus métiers
-#### CRUD des groupes privés/room
+#### CRUD des groupes privés
 ##### côté bdd
-* stockage correspondance moodle cmid (course module id) -> idroom rocketchat
+* stockage correspondance moodle cmid (course module id) -> idGroup rocketchat
 
 #### CRUD utilisateurs
 * vérification compte déjà existant
@@ -52,7 +52,7 @@ user_deleted : vérifier si le compte est dans rocket chat si oui le desactive
   * :warning: à voir suite analyse fonctionnement de la restriction 
 
 ## Restriction d'accès au module
-:warning: TODO , voir comment bien le prendre en compte pour les inscriptions/desinscriptions aux rooms rocketchat
+:warning: TODO , voir comment bien le prendre en compte pour les inscriptions/desinscriptions aux groupes rocketchat
 
 ## Administration Moodle
 fichier settings.php
@@ -70,3 +70,6 @@ fichier settings.php
 * certians evt à surcharger éventuellemet
 * peut être d'autres à créer
 //TODO
+
+## completion de l'activité RC
+* vérrifier s'il faut ou non surcharger

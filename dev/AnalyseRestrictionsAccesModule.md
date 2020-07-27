@@ -25,13 +25,13 @@ il y en a donc partout et c'est ce qui contrôle l'accès à un module pour un u
 * => pas évènement moodle
 * => il va falloir implémenter une autre solution
 
-### solutions pour propager les inscriptions aux groupes/rooms rocketchat
+### solutions pour propager les inscriptions aux groupes rocketchat
 ## task
 * pour instance de moodule roccketchat
   * si dans un cours visible et est visible
   * si ses dates de sessions sont courantes
     * pour chaque personnes inscrites au cours
-      * vérifier que le module est accessivle
+      * vérifier que le module est accessible
         * si oui inscrire si nécessaire
         * si non desinscrire si nécessaire
 ## WIP
