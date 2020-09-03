@@ -71,6 +71,25 @@ derrière c'est `get_fast_modinfo` qui récupère la totalité des infos pour un
 $info = new \core_availability\info_module($cm);
 $filtered = $info->filter_user_list($users);
 ```
+### optimisations possibles
+#### identifier les modules porteurs de restrictions
+* colonne availability de  course_module non vide
+* code json inclus qui pourrait permettre d'identifier
+* une date de modification du module est inutile car les restrictions sans lien avec une modification du module de cours
+* croisé avec le type de module on limite le nombre de modules à observer
+#### filter pour enlever certains types de restrictions 
+* par exemple la date
+* on peut déjà filtrer en amont
+```json
+"{"op":"&","c":[{"type":"date","d":">=","t":1599458400}],"showc":[true]}"
+```
+* on pourait se baser sur uen regex qui passe alors dans la requête 
+  * vérifier si possible côté sql
+    * peut probable
+    * si non php
+* ajout d'un paramètre de plugin pour filtrer d'autres chaines availability
+  * anticiper est un plus
+  
 ## On ne prend pas en charge les restrictions
 * on ne prend pas en charge les restrictions
 * paramètre
@@ -81,7 +100,9 @@ $filtered = $info->filter_user_list($users);
 * est ce faisable? à priori non
 ### Apli tierce qui communique avec moodle
 * ?
- 
+* là je vois pas
+* couteux, contraignant
+
 # Biographie
 * [https://docs.moodle.org/dev/Availability_API](https://docs.moodle.org/dev/Availability_API)
 * [https://docs.moodle.org/dev/Availability_conditions](https://docs.moodle.org/dev/Availability_conditions)
