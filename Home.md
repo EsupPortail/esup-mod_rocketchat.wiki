@@ -3,4 +3,5 @@ Welcome to the esup-mod_rocketchat wiki!
 * [Comptes rendus](CR)
 * [API Rocketchat](API-PHP-Rocket.Chat)
 * [Etapes et découpages développements](Etapes_developpement)
-  * [Analyse Restriction Accès Moodle](AnalyseRestrictionsAccesModule)
+  * [Restriction d'Accès aux module](SyntheseAccesModule)
+  * [Restriction d'Accès aux module : analyse et notes détaillées](AnalyseRestrictionsAccesModule)
