@@ -5,8 +5,8 @@
 * un compte moodle avec jeton et droits
 * :warning: voir si possible de le limiter
 ## API rocketchat moodle
-* communication entre moodle et rocketchat
-* utilisation d'un framework? spore?'
+* communication entre moodle et rocketchat **OK**
+* utilisation d'un framework? spore?' ->  Création de notre [API](https://github.com/EsupPortail/rocket-chat-rest-client/)
 ### processus métiers
 #### CRUD des groupes privés
 ##### côté bdd
