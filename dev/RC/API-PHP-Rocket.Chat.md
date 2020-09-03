@@ -2,7 +2,7 @@ Il existe une API PHP Rocket qui a été forkée un certain nombre de fois, à v
 
 Nous avons forké cette API et nous sommes en train de l'adapter à nos besoins : https://github.com/EsupPortail/rocket-chat-rest-client/
 
-Voici un résumé des fonctions de notre client :
+Voici un résumé des fonctions de notre client (au 1 septembre 2020) :
 ### Channel
 create()
 info()
