@@ -67,9 +67,12 @@ fichier settings.php
 * A faire absoluement
 
 ## Evênement moodle à créer
-* certians evt à surcharger éventuellemet
+* certians evt à surcharger éventuellement
 * peut être d'autres à créer
 //TODO
 
 ## completion de l'activité RC
 * vérrifier s'il faut ou non surcharger
+
+## prise en charge de la corbeille
+il faudrait archiver le le group RC durant cette étape
