@@ -16,3 +16,4 @@
   * ajout de données en bdd?
 * inclure des données moodle dans les goupes Rocket.Chat avec /api/v1/groups.setCustomFields
 * laisser une cron faire le ménage sur Rocket.Chat en cherchant si le module est définitivement supprimé
+  * On peut même mettre le cron sur moodle en listant tous les canaux de la plateforme RC et en comparant ceux qui sont en corbeille avec ceux ayant un customField indiquant une mise en corbeille, pour s'assurer de la cohérence.
